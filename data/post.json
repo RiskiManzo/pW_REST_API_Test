@@ -1,0 +1,17 @@
+[
+  {
+    "title": "IFG test 1",
+    "body": "First data for the POST test",
+    "userId": 1
+  },
+  {
+    "title": "IFG test 2",
+    "body": "Second data for the POST test",
+    "userId": 2
+  },
+  {
+    "title": "IFG test 3",
+    "body": "Third data for the POST test",
+    "userId": 3
+  }
+]
